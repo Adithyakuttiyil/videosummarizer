@@ -67,11 +67,11 @@
 
 <!-- ---------- SIDEBAR ---------- -->
 <div id="sidebar">
-  <a class="nav-link" href="#"><i class="bi bi-speedometer2"></i> Dashboard</a>
-  <a class="nav-link" href="#hero"><i class="bi bi-play-btn"></i> Summarize Video</a>
-  <a class="nav-link" href="#"><i class="bi bi-clock-history"></i> History</a>
-  <a class="nav-link" href="#"><i class="bi bi-journal-text"></i> Saved Notes</a>
-  <a class="nav-link" href="#"><i class="bi bi-gear"></i> Settings</a>
+  <a class="nav-link" href="{{ url_for('home') }}"><i class="bi bi-speedometer2"></i> Dashboard</a>
+  <a class="nav-link" href="{{ url_for('home') }}#hero"><i class="bi bi-play-btn"></i> Summarize Video</a>
+  <a class="nav-link" href="{{ url_for('history') }}"><i class="bi bi-clock-history"></i> History</a>
+  <a class="nav-link" href="{{ url_for('saved_notes') }}"><i class="bi bi-journal-text"></i> Saved Notes</a>
+  <a class="nav-link" href="{{ url_for('settings') }}"><i class="bi bi-gear"></i> Settings</a>
 </div>
 <div id="sidebar-toggle"><i class="bi bi-list"></i></div>
 
@@ -119,9 +119,6 @@
     <div class="col-md-4"><div class="card text-center"><i class="bi bi-journal-text"></i><h5>Bullet Point Notes</h5><p>Get clear bullet points.</p></div></div>
     <div class="col-md-4"><div class="card text-center"><i class="bi bi-question-circle"></i><h5>Auto Quiz Generator</h5><p>Test your knowledge.</p></div></div>
     <div class="col-md-4"><div class="card text-center"><i class="bi bi-lightbulb"></i><h5>Key Topic Extraction</h5><p>Highlight important topics.</p></div></div>
-    <div class="col-md-4"><div class="card text-center"><i class="bi bi-translate"></i><h5>Multi-language Support</h5><p>Summaries in many languages.</p></div></div>
-    <div class="col-md-4"><div class="card text-center"><i class="bi bi-download"></i><h5>Download as PDF</h5><p>Save notes offline.</p></div></div>
-  </div>
 </section>
 
 <!-- ---------- HOW IT WORKS ---------- -->

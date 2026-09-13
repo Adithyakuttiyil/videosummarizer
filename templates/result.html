@@ -7,11 +7,20 @@
 <body style="background:#0F172A; color:white; font-family:Poppins;">
 
 <div class="container py-5">
-    <h1 class="mb-4">🧠 Video Summary</h1>
+    <h1 class="mb-4">📝 Saved Notes</h1>
 
-    <div class="card bg-dark text-light p-4 shadow-lg">
-        <pre style="white-space: pre-wrap;">{{ summary }}</pre>
-    </div>
+    {% if notes %}
+        {% for note in notes %}
+        <div class="card bg-dark text-light p-4 shadow-lg mb-3">
+            <p class="mb-2"><strong>{{ note.video }}</strong></p>
+            <pre style="white-space: pre-wrap;">{{ note.summary }}</pre>
+        </div>
+        {% endfor %}
+    {% else %}
+        <div class="card bg-dark text-light p-4 shadow-lg">
+            <p class="mb-0">No saved notes yet. Summarize a video to create one.</p>
+        </div>
+    {% endif %}
 
     <a href="/" class="btn btn-info mt-4">⬅ Back to Home</a>
 </div>

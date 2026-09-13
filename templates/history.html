@@ -24,6 +24,7 @@ body {
     {% for item in history %}
       <div class="card p-3 my-3">
         <p><strong>Video:</strong> {{ item.video }}</p>
+        {% if item.created_at %}<small class="text-secondary">{{ item.created_at }}</small>{% endif %}
         <p style="white-space: pre-line;">{{ item.summary }}</p>
       </div>
     {% endfor %}
